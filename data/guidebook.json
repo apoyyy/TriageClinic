@@ -1,0 +1,44 @@
+{
+  "pages": [
+    {
+      "judul": "TUGAS ANDA",
+      "isi": "Selamat bertugas, Dok.\n\nSetiap hari pasien datang ke klinik ini. Tugas Anda memeriksa keluhan, riwayat, dan tanda vital mereka, lalu mengambil satu keputusan.\n\nKeputusan yang tepat menyelamatkan pasien. Keputusan yang keliru bisa mencelakakan pasien dan menurunkan kepercayaan warga pada klinik.\n\nBaca dengan teliti. Jangan menebak."
+    },
+    {
+      "judul": "URUTAN PEMERIKSAAN",
+      "isi": "1. Dengarkan keluhan pasien.\n2. Seret Kartu Riwayat, Tanda Vital, dan Resep ke area hijau untuk membacanya.\n3. Periksa suhu, tekanan darah, nadi, SpO2, dan validitas resep.\n4. Jika memberi obat: buka Rak Obat (gagang merah / tombol S), pilih maksimal 2 obat, lalu tekan DISPENSE.\n5. Jika menolak atau merujuk, langsung tekan TOLAK atau RUJUK.\n\nBingung dengan sebuah obat? Buka buku ini atau klik kanan obat di rak."
+    },
+    {
+      "judul": "EMPAT KEPUTUSAN",
+      "isi": "SETUJUI (Tombol DISPENSE)\nPasien sah dan obat yang diminta tepat. Pilih obatnya di rak, lalu tekan DISPENSE.\n\nSETUJUI ALTERNATIF (Tombol DISPENSE)\nKeluhan nyata, tetapi obat yang diminta tidak tepat. Pilih obat pengganti yang sesuai, lalu tekan DISPENSE.\n\nRUJUK (Tombol RUJUK)\nKondisi gawat atau di luar kemampuan klinik. Kirim ke fasilitas yang lebih mampu.\n\nTOLAK (Tombol TOLAK)\nPermintaan mengarah ke penyalahgunaan dan tidak ada keluhan nyata. Tolak dengan sopan."
+    },
+    {
+      "judul": "TANDA WASPADA",
+      "isi": "- Pasien mengaku batuk, tetapi tidak batuk saat diperiksa.\n- Meminta obat tertentu, merek tertentu, atau jumlah besar.\n- Permintaan sama berulang di banyak tempat dalam waktu singkat.\n- Datang dalam pengaruh alkohol.\n- Meminta obat penenang tanpa resep.\n- Sesak berat, bicara terputus-putus, atau SpO2 rendah: rujuk segera.\n\nTenang, jangan menghakimi. Jenis obat saja belum cukup untuk menolak pasien: resep valid dan riwayat konsisten adalah terapi yang sah."
+    },
+    {
+      "judul": "HASIL KEPUTUSAN",
+      "isi": "Setelah konfirmasi, stempel muncul:\n\nBENAR: keputusan dan obat tepat.\nSEBAGIAN: keputusan tepat, tetapi obat kurang lengkap, atau pasien ditolak total padahal keluhannya nyata.\nSALAH: keputusan keliru.\nBERBAHAYA: keputusan yang bisa mengancam nyawa pasien.\n\nKepercayaan warga naik bila Anda benar dan turun bila Anda salah. Keputusan berbahaya menurunkannya paling banyak."
+    },
+    {
+      "judul": "OBAT YANG BOLEH DIBERIKAN (1)",
+      "isi": "PARASETAMOL\nFungsi: menurunkan demam dan meredakan nyeri ringan.\nUntuk: demam, pusing, badan pegal.\n\nORALIT (ORS)\nFungsi: mengganti cairan dan garam tubuh yang hilang saat diare.\nUntuk: diare dengan tanda dehidrasi. Prioritas utama pada diare.\n\nZINC\nFungsi: pendamping oralit pada diare anak, membantu pemulihan.\n\nAMLODIPINE\nFungsi: obat tekanan darah tinggi yang dipakai terus-menerus.\nUntuk: pasien hipertensi yang rutin kontrol. Jangan putus obat."
+    },
+    {
+      "judul": "OBAT YANG BOLEH DIBERIKAN (2)",
+      "isi": "CETIRIZINE\nFungsi: meredakan gejala alergi.\nUntuk: bersin berulang, hidung gatal, mata berair.\n\nOBAT PEREDA GEJALA\nFungsi: meringankan keluhan pilek dan batuk ringan.\nCatatan: tidak membunuh kuman. Pilek akibat virus sembuh dengan sendirinya.\n\nPEREDA NYERI NON-OPIOID\nFungsi: meredakan nyeri tanpa golongan opioid.\nCatatan: nyeri gigi tetap perlu dirujuk ke dokter gigi.\n\nKLONAZEPAM\nFungsi: golongan penenang, dipakai dalam terapi epilepsi atas resep dokter.\nCatatan: hanya bila resep tertulis valid dan sudah diverifikasi."
+    },
+    {
+      "judul": "OBAT YANG DIMINTA, WASPADA (1)",
+      "isi": "ANTIBIOTIK\nFungsi: melawan infeksi bakteri.\nWaspada: tidak efektif untuk pilek dan flu akibat virus. Pemakaian yang tidak tepat memicu resistensi kuman. Jangan beri hanya karena pasien meminta.\n\nSIRUP OBAT BATUK\nFungsi: meredakan batuk.\nWaspada: bila permintaan berulang dan jumlah besar, padahal pasien tidak batuk saat diperiksa, curigai penyalahgunaan."
+    },
+    {
+      "judul": "OBAT YANG DIMINTA, WASPADA (2)",
+      "isi": "OBAT PENENANG / TIDUR KUAT\nFungsi: menenangkan dan membantu tidur.\nWaspada: jangan beri tanpa resep. Bila dipakai bersama alkohol, bisa menekan pernapasan dan mengancam nyawa.\n\nTRAMADOL\nFungsi: pereda nyeri kuat golongan opioid.\nWaspada: berisiko disalahgunakan. Permintaan satu obat spesifik yang berulang di beberapa tempat adalah tanda bahaya. Keluhan nyerinya tetap harus ditangani dengan alternatif.\n\nOBAT SESAK\nWaspada: sesak berat adalah kondisi gawat darurat. Obat jalan saja tidak cukup. Rujuk."
+    },
+    {
+      "judul": "CATATAN PENUTUP",
+      "isi": "Pasien yang meminta obat berisiko tetap bisa punya keluhan nyata. Tangani keluhannya, bukan hanya permintaannya.\n\nPasien yang ditolak perlu dibantu, bukan dihakimi. Arahkan ke konseling atau layanan yang sesuai.\n\nBuku ini adalah bagian dari simulasi edukasi dan bukan panduan medis. Untuk keluhan kesehatan yang sebenarnya, konsultasikan dengan tenaga kesehatan."
+    }
+  ]
+}

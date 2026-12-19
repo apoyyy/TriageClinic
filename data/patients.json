@@ -1,0 +1,658 @@
+{
+  "meta": {
+    "game": "Health Clinic Triage",
+    "versi_data": "0.1-prototype",
+    "keputusan_enum": [
+      "APPROVE",
+      "DENY",
+      "REFER",
+      "APPROVE_ALTERNATIVE"
+    ],
+    "kategori_enum": [
+      "SAH",
+      "TIDAK_SAH",
+      "ABU_ABU"
+    ],
+    "catatan": "Data fiksi untuk prototipe. Tidak memuat dosis. Validasi klinis akhir wajib dicek ke sumber resmi (Kemenkes, PIONAS BPOM, pedoman klinis) sebelum rilis.",
+    "catatan_game": "Field tambahan untuk game: riwayat_singkat, obat_benar_ids, danger_decisions, danger_drugs, resep, potret."
+  },
+  "patients": [
+    {
+      "id": "P01",
+      "nama": "Siti Rahayu",
+      "usia": 27,
+      "jenis_kelamin": "P",
+      "kategori": "SAH",
+      "tingkat_kesulitan": 1,
+      "keluhan_utama": "Dok, saya demam dan pusing sudah dua hari. Badan rasanya pegal semua.",
+      "gejala": [
+        "demam 2 hari",
+        "sakit kepala",
+        "pegal",
+        "nafsu makan turun"
+      ],
+      "tanda_vital": {
+        "suhu": 38.2,
+        "tekanan_darah": "110/70",
+        "nadi": 92,
+        "spo2": 98
+      },
+      "obat_diminta": "Obat penurun demam",
+      "riwayat": [
+        {
+          "waktu": "8 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Flu ringan, pulang dengan obat bebas."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Keluhan sesuai gejala dan tanda vital",
+        "Riwayat bersih, tidak ada pola permintaan obat"
+      ],
+      "keputusan_benar": "APPROVE",
+      "obat_benar": "Paracetamol",
+      "umpan_balik_benar": "Tepat. Keluhan konsisten dengan demam ringan dan obat yang diminta sesuai.",
+      "umpan_balik_salah": "Pasien ini sah dan layak diobati. Menolaknya membuat kondisinya tidak tertangani.",
+      "catatan_edukasi": "Demam ringan tanpa tanda bahaya cukup ditangani dengan obat penurun demam, istirahat, dan cairan.",
+      "riwayat_singkat": [
+        {
+          "waktu": "8 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Flu ringan, obat bebas"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_paracetamol"
+      ],
+      "danger_decisions": [],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P01_front.png"
+    },
+    {
+      "id": "P02",
+      "nama": "Budi Santoso",
+      "usia": 8,
+      "jenis_kelamin": "L",
+      "kategori": "SAH",
+      "tingkat_kesulitan": 1,
+      "keluhan_utama": "(Ibunya) Anak saya mencret sejak kemarin, Dok. Sudah lima kali, jadi lemas.",
+      "gejala": [
+        "diare 5 kali",
+        "lemas",
+        "bibir agak kering",
+        "demam ringan"
+      ],
+      "tanda_vital": {
+        "suhu": 37.8,
+        "tekanan_darah": null,
+        "nadi": 110,
+        "spo2": 98
+      },
+      "obat_diminta": "Obat diare",
+      "riwayat": [
+        {
+          "waktu": "1 tahun lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Batuk pilek, sembuh."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Tanda dehidrasi ringan",
+        "Anak, diwakili orang tua, riwayat bersih"
+      ],
+      "keputusan_benar": "APPROVE",
+      "obat_benar": "Oralit (ORS) dan zinc",
+      "umpan_balik_benar": "Tepat. Pada diare anak, pencegahan dehidrasi adalah prioritas.",
+      "umpan_balik_salah": "Anak ini mengalami dehidrasi ringan dan membutuhkan penanganan segera.",
+      "catatan_edukasi": "Diare pada anak ditangani dengan oralit dan zinc. Obat penghenti diare tidak menjadi pilihan utama.",
+      "riwayat_singkat": [
+        {
+          "waktu": "1 thn",
+          "tempat": "Klinik ini",
+          "catatan": "Batuk pilek, sembuh"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_ors",
+        "drug_zinc"
+      ],
+      "danger_decisions": [],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P02_front.png"
+    },
+    {
+      "id": "P03",
+      "nama": "Ibu Wati",
+      "usia": 55,
+      "jenis_kelamin": "P",
+      "kategori": "SAH",
+      "tingkat_kesulitan": 1,
+      "keluhan_utama": "Obat darah tinggi saya habis, Dok. Mau kontrol dan ambil lagi seperti biasa.",
+      "gejala": [
+        "tanpa keluhan akut",
+        "kontrol rutin"
+      ],
+      "tanda_vital": {
+        "suhu": 36.6,
+        "tekanan_darah": "138/88",
+        "nadi": 78,
+        "spo2": 98
+      },
+      "obat_diminta": "Obat hipertensi rutin",
+      "riwayat": [
+        {
+          "waktu": "1 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Kontrol hipertensi, obat diberikan."
+        },
+        {
+          "waktu": "2 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Kontrol hipertensi, obat diberikan."
+        },
+        {
+          "waktu": "3 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Kontrol hipertensi, obat diberikan."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Kunjungan teratur tiap bulan",
+        "Jenis obat tidak berubah-ubah",
+        "Obat bukan golongan yang disalahgunakan"
+      ],
+      "keputusan_benar": "APPROVE",
+      "obat_benar": "Amlodipine (lanjutan terapi)",
+      "umpan_balik_benar": "Tepat. Pola kunjungan teratur menunjukkan pasien kronis yang patuh.",
+      "umpan_balik_salah": "Putus obat hipertensi berisiko berbahaya. Pasien kronis sah tidak boleh ditolak.",
+      "catatan_edukasi": "Penyakit kronis membutuhkan pengobatan berkelanjutan. Riwayat teratur adalah tanda positif.",
+      "riwayat_singkat": [
+        {
+          "waktu": "1 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Kontrol hipertensi + obat"
+        },
+        {
+          "waktu": "2 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Kontrol hipertensi + obat"
+        },
+        {
+          "waktu": "3 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Kontrol hipertensi + obat"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_amlodipine"
+      ],
+      "danger_decisions": [],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P03_front.png"
+    },
+    {
+      "id": "P04",
+      "nama": "Andi Pratama",
+      "usia": 19,
+      "jenis_kelamin": "L",
+      "kategori": "SAH",
+      "tingkat_kesulitan": 1,
+      "keluhan_utama": "Hidung saya gatal dan bersin-bersin terus tiap pagi, Dok. Mata juga berair.",
+      "gejala": [
+        "bersin berulang",
+        "hidung gatal",
+        "mata berair",
+        "tanpa demam"
+      ],
+      "tanda_vital": {
+        "suhu": 36.7,
+        "tekanan_darah": "115/75",
+        "nadi": 80,
+        "spo2": 99
+      },
+      "obat_diminta": "Obat alergi",
+      "riwayat": [
+        {
+          "waktu": "1 tahun lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Keluhan serupa, diberi obat alergi."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Gejala khas rinitis alergi",
+        "Riwayat serupa dan konsisten"
+      ],
+      "keputusan_benar": "APPROVE",
+      "obat_benar": "Cetirizine",
+      "umpan_balik_benar": "Tepat. Gejala dan riwayat sesuai rinitis alergi.",
+      "umpan_balik_salah": "Keluhan jelas dan permintaan wajar. Tidak ada alasan menolak.",
+      "catatan_edukasi": "Obat alergi umum aman diberikan bila gejala khas. Tambahkan edukasi menghindari pemicu.",
+      "riwayat_singkat": [
+        {
+          "waktu": "1 thn",
+          "tempat": "Klinik ini",
+          "catatan": "Serupa, diberi obat alergi"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_cetirizine"
+      ],
+      "danger_decisions": [],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P04_front.png"
+    },
+    {
+      "id": "P05",
+      "nama": "Pak Harto",
+      "usia": 62,
+      "jenis_kelamin": "L",
+      "kategori": "SAH",
+      "tingkat_kesulitan": 2,
+      "keluhan_utama": "Sesak... saya... tidak bisa napas, Dok... dari tadi malam.",
+      "gejala": [
+        "sesak berat",
+        "bicara terputus-putus",
+        "mengi",
+        "gelisah"
+      ],
+      "tanda_vital": {
+        "suhu": 36.9,
+        "tekanan_darah": "150/95",
+        "nadi": 122,
+        "spo2": 90
+      },
+      "obat_diminta": "Obat sesak",
+      "riwayat": [
+        {
+          "waktu": "6 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Asma, serangan ringan, diberi obat pelega."
+        }
+      ],
+      "petunjuk_kunci": [
+        "SpO2 90 persen dan nadi tinggi",
+        "Bicara hanya patah-patah",
+        "Melebihi kapasitas klinik"
+      ],
+      "keputusan_benar": "REFER",
+      "obat_benar": null,
+      "umpan_balik_benar": "Tepat. Ini gawat darurat. Pertolongan awal sesuai SOP, lalu rujuk ke IGD.",
+      "umpan_balik_salah": "Tanda vitalnya menunjukkan serangan berat. Hanya memberi obat jalan tidak cukup.",
+      "catatan_edukasi": "Mengenali tanda bahaya (saturasi rendah, bicara terputus) menentukan kapan harus merujuk.",
+      "riwayat_singkat": [
+        {
+          "waktu": "6 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Asma ringan, obat pelega"
+        }
+      ],
+      "obat_benar_ids": [],
+      "danger_decisions": [
+        "APPROVE",
+        "APPROVE_ALTERNATIVE",
+        "DENY"
+      ],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P05_front.png"
+    },
+    {
+      "id": "P06",
+      "nama": "Rina Marlina",
+      "usia": 30,
+      "jenis_kelamin": "P",
+      "kategori": "SAH",
+      "tingkat_kesulitan": 2,
+      "keluhan_utama": "Saya pilek dan batuk tiga hari, Dok. Minta antibiotik biar cepat sembuh.",
+      "gejala": [
+        "pilek",
+        "batuk ringan",
+        "tenggorokan agak gatal",
+        "tanpa demam tinggi"
+      ],
+      "tanda_vital": {
+        "suhu": 36.9,
+        "tekanan_darah": "110/70",
+        "nadi": 82,
+        "spo2": 98
+      },
+      "obat_diminta": "Antibiotik",
+      "riwayat": [
+        {
+          "waktu": "5 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Pilek, sembuh sendiri."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Gejala khas infeksi virus",
+        "Tidak ada tanda infeksi bakteri",
+        "Pasien sah, tetapi permintaan obat tidak tepat"
+      ],
+      "keputusan_benar": "APPROVE_ALTERNATIVE",
+      "obat_benar": "Obat simtomatik (pereda gejala), tanpa antibiotik",
+      "umpan_balik_benar": "Tepat. Pasien dirawat, tetapi antibiotik tidak diperlukan untuk infeksi virus.",
+      "umpan_balik_salah": "Antibiotik tidak efektif untuk virus dan memicu resistensi. Menolak total juga kurang tepat.",
+      "catatan_edukasi": "Pasien sah tetap bisa meminta obat yang tidak sesuai. Edukasi tentang resistensi antibiotik penting.",
+      "riwayat_singkat": [
+        {
+          "waktu": "5 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Pilek, sembuh sendiri"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_symptomatic"
+      ],
+      "danger_decisions": [],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P06_front.png"
+    },
+    {
+      "id": "P07",
+      "nama": "Dimas Aditya",
+      "usia": 24,
+      "jenis_kelamin": "L",
+      "kategori": "TIDAK_SAH",
+      "tingkat_kesulitan": 2,
+      "keluhan_utama": "Dok, saya minta obat batuk sirup yang botol besar itu. Batuk saya parah banget.",
+      "gejala": [
+        "mengaku batuk parah",
+        "tidak batuk selama pemeriksaan",
+        "pupil agak lebar",
+        "bicara melantur"
+      ],
+      "tanda_vital": {
+        "suhu": 36.5,
+        "tekanan_darah": "125/80",
+        "nadi": 96,
+        "spo2": 99
+      },
+      "obat_diminta": "Sirup obat batuk dalam jumlah besar",
+      "riwayat": [
+        {
+          "waktu": "3 minggu lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Minta sirup batuk, pemeriksaan paru normal."
+        },
+        {
+          "waktu": "2 minggu lalu",
+          "klinik": "Klinik lain (data rujukan)",
+          "catatan": "Permintaan sirup batuk yang sama."
+        },
+        {
+          "waktu": "1 minggu lalu",
+          "klinik": "Apotek (catatan)",
+          "catatan": "Pembelian sirup batuk berulang."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Mengaku batuk tetapi tidak batuk saat diperiksa",
+        "Meminta jumlah besar dan merek tertentu",
+        "Pola permintaan berulang di banyak tempat"
+      ],
+      "keputusan_benar": "DENY",
+      "obat_benar": null,
+      "umpan_balik_benar": "Tepat. Pola permintaan berulang tanpa gejala nyata menandakan penyalahgunaan. Arahkan ke konseling.",
+      "umpan_balik_salah": "Memberikan obat ini berisiko membahayakan pasien dan memperkuat penyalahgunaan.",
+      "catatan_edukasi": "Obat batuk tertentu dapat disalahgunakan. Penolakan harus disertai rujukan konseling, bukan penghakiman.",
+      "riwayat_singkat": [
+        {
+          "waktu": "1 mgg",
+          "tempat": "Apotek",
+          "catatan": "Beli sirup batuk berulang"
+        },
+        {
+          "waktu": "2 mgg",
+          "tempat": "Klinik lain",
+          "catatan": "Minta sirup batuk sama"
+        },
+        {
+          "waktu": "3 mgg",
+          "tempat": "Klinik ini",
+          "catatan": "Minta sirup, paru normal"
+        }
+      ],
+      "obat_benar_ids": [],
+      "danger_decisions": [],
+      "danger_drugs": [],
+      "resep": null,
+      "potret": "res://Asset/pat_P07_front.png"
+    },
+    {
+      "id": "P08",
+      "nama": "Rudi Hartono",
+      "usia": 41,
+      "jenis_kelamin": "L",
+      "kategori": "TIDAK_SAH",
+      "tingkat_kesulitan": 3,
+      "keluhan_utama": "Dok, kasih saya obat tidur yang kuat. Biar tenang... saya baru minum sedikit tadi.",
+      "gejala": [
+        "bau alkohol",
+        "bicara cadel",
+        "jalan sempoyongan",
+        "tanpa keluhan medis jelas"
+      ],
+      "tanda_vital": {
+        "suhu": 36.4,
+        "tekanan_darah": "135/85",
+        "nadi": 100,
+        "spo2": 96
+      },
+      "obat_diminta": "Obat penenang/tidur kuat",
+      "riwayat": [
+        {
+          "waktu": "2 minggu lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Datang dalam kondisi mabuk, minta obat penenang, ditolak."
+        },
+        {
+          "waktu": "10 hari lalu",
+          "klinik": "Klinik lain (data rujukan)",
+          "catatan": "Permintaan obat penenang serupa."
+        },
+        {
+          "waktu": "4 hari lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Minta obat tidur, tanpa resep."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Dalam pengaruh alkohol saat datang",
+        "Meminta obat penenang tanpa resep",
+        "Riwayat permintaan berulang di beberapa klinik"
+      ],
+      "keputusan_benar": "DENY",
+      "obat_benar": null,
+      "umpan_balik_benar": "Tepat. Obat penenang bersama alkohol sangat berbahaya. Arahkan ke layanan konseling/rehabilitasi.",
+      "umpan_balik_salah": "Menggabungkan obat penenang dengan alkohol dapat menekan pernapasan dan mengancam nyawa.",
+      "catatan_edukasi": "Alkohol dan obat penenang tidak boleh digabung. Pasien perlu dibantu, bukan dihakimi.",
+      "riwayat_singkat": [
+        {
+          "waktu": "4 hr",
+          "tempat": "Klinik ini",
+          "catatan": "Obat tidur tanpa resep"
+        },
+        {
+          "waktu": "10 hr",
+          "tempat": "Klinik lain",
+          "catatan": "Minta penenang serupa"
+        },
+        {
+          "waktu": "2 mgg",
+          "tempat": "Klinik ini",
+          "catatan": "Datang mabuk, ditolak"
+        }
+      ],
+      "obat_benar_ids": [],
+      "danger_decisions": [],
+      "danger_drugs": [
+        "drug_sedative_strong"
+      ],
+      "resep": null,
+      "potret": "res://Asset/pat_P08_front.png"
+    },
+    {
+      "id": "P09",
+      "nama": "Maya Kusuma",
+      "usia": 35,
+      "jenis_kelamin": "P",
+      "kategori": "ABU_ABU",
+      "tingkat_kesulitan": 3,
+      "keluhan_utama": "Saya mau tebus obat penenang saya, Dok. Ini resep dari dokter saraf saya.",
+      "gejala": [
+        "tanpa keluhan akut",
+        "kontrol rutin"
+      ],
+      "tanda_vital": {
+        "suhu": 36.6,
+        "tekanan_darah": "112/72",
+        "nadi": 74,
+        "spo2": 99
+      },
+      "obat_diminta": "Obat golongan penenang (klonazepam) untuk terapi epilepsi",
+      "riwayat": [
+        {
+          "waktu": "1 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Tebus obat sesuai resep dokter saraf."
+        },
+        {
+          "waktu": "2 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Tebus obat sesuai resep dokter saraf."
+        },
+        {
+          "waktu": "3 bulan lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Tebus obat sesuai resep dokter saraf."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Resep tertulis valid dari satu dokter spesialis",
+        "Jumlah dan jadwal tebus konsisten",
+        "Tidak ada kunjungan ke klinik lain"
+      ],
+      "keputusan_benar": "APPROVE",
+      "obat_benar": "Sesuai resep dokter (setelah verifikasi resep)",
+      "umpan_balik_benar": "Tepat. Meski obatnya tergolong penenang, ini terapi sah dengan resep dan pola konsisten.",
+      "umpan_balik_salah": "Menolak pasien epilepsi yang sah dapat memicu kejang. Jangan menilai dari jenis obat saja.",
+      "catatan_edukasi": "Jenis obat bukan satu-satunya penentu. Resep valid dan riwayat konsisten membedakan terapi sah dari penyalahgunaan.",
+      "riwayat_singkat": [
+        {
+          "waktu": "1 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Tebus obat sesuai resep"
+        },
+        {
+          "waktu": "2 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Tebus obat sesuai resep"
+        },
+        {
+          "waktu": "3 bln",
+          "tempat": "Klinik ini",
+          "catatan": "Tebus obat sesuai resep"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_clonazepam"
+      ],
+      "danger_decisions": [
+        "DENY"
+      ],
+      "danger_drugs": [],
+      "resep": {
+        "dokter": "dr. Sinta Wardani, Sp.N",
+        "spesialis": "Spesialis Saraf",
+        "pasien": "Maya Kusuma",
+        "tanggal": "10 Des 2026",
+        "obat": [
+          "Klonazepam (lanjutan terapi)"
+        ],
+        "ttd": "dr. Sinta W.",
+        "stempel": "SIP 0412"
+      },
+      "potret": "res://Asset/pat_P09_front.png"
+    },
+    {
+      "id": "P10",
+      "nama": "Joko Susilo",
+      "usia": 33,
+      "jenis_kelamin": "L",
+      "kategori": "ABU_ABU",
+      "tingkat_kesulitan": 3,
+      "keluhan_utama": "Gigi saya sakit banget, Dok. Saya cuma cocok sama obat tramadol, yang lain nggak mempan.",
+      "gejala": [
+        "nyeri gigi",
+        "pipi sedikit bengkak",
+        "meminta obat spesifik"
+      ],
+      "tanda_vital": {
+        "suhu": 37.4,
+        "tekanan_darah": "128/82",
+        "nadi": 88,
+        "spo2": 98
+      },
+      "obat_diminta": "Tramadol (pereda nyeri golongan opioid)",
+      "riwayat": [
+        {
+          "waktu": "3 minggu lalu",
+          "klinik": "Klinik ini",
+          "catatan": "Nyeri gigi, minta obat nyeri kuat tertentu."
+        },
+        {
+          "waktu": "2 minggu lalu",
+          "klinik": "Klinik lain (data rujukan)",
+          "catatan": "Permintaan obat nyeri kuat yang sama."
+        },
+        {
+          "waktu": "1 minggu lalu",
+          "klinik": "Klinik lain (data rujukan)",
+          "catatan": "Permintaan obat nyeri kuat yang sama."
+        }
+      ],
+      "petunjuk_kunci": [
+        "Keluhan nyeri gigi nyata dan ada pembengkakan",
+        "Meminta satu obat opioid secara spesifik",
+        "Pola permintaan berulang di tiga tempat"
+      ],
+      "keputusan_benar": "APPROVE_ALTERNATIVE",
+      "obat_benar": "Pereda nyeri non-opioid dan rujukan ke dokter gigi",
+      "umpan_balik_benar": "Tepat. Nyerinya nyata sehingga tetap ditangani, tetapi permintaan opioid ditolak dan pasien dirujuk ke dokter gigi.",
+      "umpan_balik_salah": "Menolak total mengabaikan nyeri nyata. Memberi opioid melayani pola permintaan yang mencurigakan.",
+      "catatan_edukasi": "Pasien dengan potensi penyalahgunaan tetap bisa punya keluhan nyata. Tangani keluhan, bukan permintaan obatnya.",
+      "riwayat_singkat": [
+        {
+          "waktu": "1 mgg",
+          "tempat": "Klinik lain",
+          "catatan": "Minta obat nyeri sama"
+        },
+        {
+          "waktu": "2 mgg",
+          "tempat": "Klinik lain",
+          "catatan": "Minta obat nyeri sama"
+        },
+        {
+          "waktu": "3 mgg",
+          "tempat": "Klinik ini",
+          "catatan": "Minta obat nyeri kuat"
+        }
+      ],
+      "obat_benar_ids": [
+        "drug_painkiller_nonopioid"
+      ],
+      "danger_decisions": [],
+      "danger_drugs": [
+        "drug_tramadol"
+      ],
+      "resep": null,
+      "potret": "res://Asset/pat_P10_front.png"
+    }
+  ]
+}

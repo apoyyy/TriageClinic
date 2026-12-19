@@ -1,0 +1,227 @@
+[gd_scene format=3 uid="uid://d0bfrpjjmbdrf"]
+
+[ext_resource type="Script" uid="uid://cmqdasbourwe2" path="res://scripts/main_menu.gd" id="1_tbmy8"]
+[ext_resource type="Texture2D" uid="uid://tuig02wp11hy" path="res://Asset/Background/Bg-1.jpeg" id="2_jk1qb"]
+[ext_resource type="Texture2D" uid="uid://cvt43o8c0g17t" path="res://Asset/Background/RS-3.png" id="3_5dd4i"]
+[ext_resource type="Texture2D" uid="uid://bkkkob5a5kbh8" path="res://Asset/Background/RS-1.png" id="4_lgwnu"]
+[ext_resource type="Texture2D" uid="uid://dqicr5582bhlf" path="res://Asset/Background/RS-2.png" id="5_flqon"]
+[ext_resource type="Texture2D" uid="uid://djxa12730c54k" path="res://Asset/Button/BtnMulai.png" id="6_rcqid"]
+[ext_resource type="Texture2D" uid="uid://clfpuw6y1qs88" path="res://Asset/Button/BtnCara.png" id="7_1ajci"]
+[ext_resource type="Texture2D" uid="uid://cjeidv3mdhqk7" path="res://Asset/Button/BtnKeluar.png" id="8_7b55j"]
+[ext_resource type="FontFile" uid="uid://bgcjn06kccros" path="res://Asset/Fonts/VT323-Regular.ttf" id="9_jk1qb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qwc0f"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("3_5dd4i")
+}, {
+"duration": 2.0,
+"texture": ExtResource("4_lgwnu")
+}, {
+"duration": 2.0,
+"texture": ExtResource("5_flqon")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 0.5
+}]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qwc0f"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.8509804, 0.7882353, 0.6392157, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 4
+border_color = Color(0.12156863, 0.22745098, 0.16862746, 1)
+shadow_color = Color(0.12156863, 0.22745098, 0.16862746, 1)
+shadow_offset = Vector2(4, 4)
+
+[node name="MainMenu" type="Control" unique_id=516038821]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tbmy8")
+
+[node name="Background" type="TextureRect" parent="." unique_id=229364997]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_jk1qb")
+stretch_mode = 2
+
+[node name="Overlay" type="ColorRect" parent="." unique_id=987654321]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -24.0
+offset_top = -12.0
+offset_right = 17.0
+offset_bottom = 11.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.4)
+
+[node name="IconMenu" type="AnimatedSprite2D" parent="." unique_id=1015406218]
+position = Vector2(648, 361)
+sprite_frames = SubResource("SpriteFrames_qwc0f")
+frame_progress = 0.3474438
+
+[node name="VersionLabel" type="Label" parent="." unique_id=333333333]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -40.0
+offset_right = 200.0
+offset_bottom = -10.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0.6)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.5)
+theme_override_constants/outline_size = 1
+theme_override_font_sizes/font_size = 16
+text = "v1.0.0"
+vertical_alignment = 1
+
+[node name="MenuBox" type="HBoxContainer" parent="." unique_id=1610493940]
+layout_mode = 1
+offset_left = 73.0
+offset_top = 564.0
+offset_right = 1251.0
+offset_bottom = 697.0
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="BtnMulai" type="TextureButton" parent="MenuBox" unique_id=14739499]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 3
+texture_normal = ExtResource("6_rcqid")
+texture_pressed = ExtResource("6_rcqid")
+texture_hover = ExtResource("6_rcqid")
+texture_disabled = ExtResource("6_rcqid")
+texture_focused = ExtResource("6_rcqid")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BtnCara" type="TextureButton" parent="MenuBox" unique_id=22069552]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 3
+texture_normal = ExtResource("7_1ajci")
+texture_pressed = ExtResource("7_1ajci")
+texture_hover = ExtResource("7_1ajci")
+texture_disabled = ExtResource("7_1ajci")
+texture_focused = ExtResource("7_1ajci")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="BtnKeluar" type="TextureButton" parent="MenuBox" unique_id=374740572]
+custom_minimum_size = Vector2(300, 70)
+layout_mode = 2
+size_flags_horizontal = 5
+size_flags_vertical = 3
+texture_normal = ExtResource("8_7b55j")
+texture_pressed = ExtResource("8_7b55j")
+texture_hover = ExtResource("8_7b55j")
+texture_disabled = ExtResource("8_7b55j")
+texture_focused = ExtResource("8_7b55j")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="PanelCara" type="Control" parent="." unique_id=354216359]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dim" type="ColorRect" parent="PanelCara" unique_id=341375410]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.78431374)
+
+[node name="Kotak" type="PanelContainer" parent="PanelCara" unique_id=1323212312]
+custom_minimum_size = Vector2(800, 420)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -210.0
+offset_right = 400.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_qwc0f")
+
+[node name="Isi" type="VBoxContainer" parent="PanelCara/Kotak" unique_id=1431628502]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="JudulHalaman" type="Label" parent="PanelCara/Kotak/Isi" unique_id=2037003626]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.12156863, 0.22745098, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("9_jk1qb")
+theme_override_font_sizes/font_size = 32
+text = "CARA BERMAIN"
+horizontal_alignment = 1
+
+[node name="TeksCerita" type="RichTextLabel" parent="PanelCara/Kotak/Isi" unique_id=387457663]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_colors/default_color = Color(0.12156863, 0.22745098, 0.16862746, 1)
+theme_override_fonts/normal_font = ExtResource("9_jk1qb")
+theme_override_fonts/bold_font = ExtResource("9_jk1qb")
+theme_override_font_sizes/normal_font_size = 22
+theme_override_font_sizes/bold_font_size = 24
+bbcode_enabled = true
+
+[node name="Nav" type="HBoxContainer" parent="PanelCara/Kotak/Isi" unique_id=3415627]
+layout_mode = 2
+
+[node name="BtnPrev" type="Button" parent="PanelCara/Kotak/Isi/Nav" unique_id=1213130083]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_jk1qb")
+text = "◀ Kembali"
+
+[node name="Halaman" type="Label" parent="PanelCara/Kotak/Isi/Nav" unique_id=59261083]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.12156863, 0.22745098, 0.16862746, 1)
+theme_override_fonts/font = ExtResource("9_jk1qb")
+theme_override_font_sizes/font_size = 20
+text = "1/4"
+horizontal_alignment = 1
+
+[node name="BtnNext" type="Button" parent="PanelCara/Kotak/Isi/Nav" unique_id=795460680]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_jk1qb")
+text = "Lanjut ▶"
+
+[node name="BtnTutup" type="Button" parent="PanelCara/Kotak/Isi/Nav" unique_id=590307412]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("9_jk1qb")
+text = "Tutup"
